@@ -1,0 +1,9 @@
+description: "Witness primitives for capability protocols in Swift, supporting Carrier, Mutator, and similar capability types."
+topics:
+  - primitives
+  - witness
+  - capability-protocol
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
