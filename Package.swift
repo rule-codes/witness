@@ -12,10 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Witness", targets: ["Witness"]),
-
-        .library(name: "Witness Foundation Integration", targets: ["Witness Foundation Integration"]),
-        .library(name: "Witness Test Support", targets: ["Witness Test Support"]),
+        .library(name: "Witness", targets: ["Witness"])
     ],
     dependencies: [],
     targets: [
@@ -24,26 +21,10 @@ let package = Package(
             dependencies: [],
             path: "Sources/Witness"
         ),
-
-        .target(
-            name: "Witness Foundation Integration",
-            dependencies: [
-                .target(name: "Witness")
-            ],
-            path: "Sources/Witness Foundation Integration"
-        ),
-        .target(
-            name: "Witness Test Support",
-            dependencies: [
-                .target(name: "Witness")
-            ],
-            path: "Tests/Support"
-        ),
         .testTarget(
             name: "Witness Tests",
             dependencies: [
-                .target(name: "Witness"),
-                .target(name: "Witness Test Support"),
+                .target(name: "Witness")
             ],
             path: "Tests/Witness Tests"
         ),
